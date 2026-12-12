@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "696897561951",
+    "project_id": "rehlaty-a69f7",
+    "storage_bucket": "rehlaty-a69f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696897561951:android:c163f5bf4e5e1f7c5c82ea",
+        "android_client_info": {
+          "package_name": "com.example.rehlaty"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "696897561951-o9ujtete0rcq0n7qeaqja6vbfqmbakl4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyndsDKoLx3lcqF_BeswFdhKU6hXJ_MXM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "696897561951-o9ujtete0rcq0n7qeaqja6vbfqmbakl4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
