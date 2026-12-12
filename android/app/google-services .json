@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "696897561951-a9b38gmts4ck03qfe7qv7bp4vetm34i7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.rehlaty",
+            "certificate_hash": "7728005cbaa4f6fe8eb83c3518c556f7edeb875b"
+          }
+        },
+        {
           "client_id": "696897561951-o9ujtete0rcq0n7qeaqja6vbfqmbakl4.apps.googleusercontent.com",
           "client_type": 3
         }
@@ -29,6 +37,13 @@
             {
               "client_id": "696897561951-o9ujtete0rcq0n7qeaqja6vbfqmbakl4.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "696897561951-49e8f8ijql9sauiclllu4tp70sh2c0nk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.rehlaty"
+              }
             }
           ]
         }
